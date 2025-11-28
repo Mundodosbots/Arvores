@@ -1,0 +1,24 @@
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Arquivos gerados
+resultados_arvores.csv
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
